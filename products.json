@@ -1,0 +1,20 @@
+{
+  "products": [
+    {
+      "id": "context-rag",
+      "repo": "https://github.com/jamarrial/context-rag.git",
+      "layout": "docs",
+      "pin": "tag",
+      "ref": null,
+      "docs": "docs",
+      "openapi": "openapi.json"
+    },
+    {
+      "id": "agent-kit",
+      "repo": "https://github.com/jamarrial/agent-kit.git",
+      "layout": "claude-plugin",
+      "pin": "commit",
+      "ref": null
+    }
+  ]
+}

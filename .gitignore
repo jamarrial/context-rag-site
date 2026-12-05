@@ -1,0 +1,9 @@
+node_modules/
+build/
+.docusaurus/
+content/
+.claude/settings.local.json
+.DS_Store
+.idea/
+.venv
+.env
